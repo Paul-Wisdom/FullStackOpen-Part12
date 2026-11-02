@@ -1,0 +1,8 @@
+ubuntu@instance-20260707-1326:~/full-stack-part012/answers$ docker start intelligent_nightingale -i
+root@34ac1319037a:/# apt-get update
+root@34ac1319037a:/# apt-get install curl
+root@34ac1319037a:/# curl -sL https://deb.nodesource.com/setup_24.x | bash
+root@34ac1319037a:/# apt-get install -y nodejs
+root@34ac1319037a:/# nodejs /usr/src/app/index.js
+Hello World
+root@34ac1319037a:/#
